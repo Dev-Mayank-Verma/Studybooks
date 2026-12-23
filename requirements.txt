@@ -1,4 +1,0 @@
-pyrogram==2.0.106
-requests>=2.31
-# speedup (optional) — build tools na hon to install fail ho sakta hai, skip kar dena
-# tgcrypto
